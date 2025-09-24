@@ -1,0 +1,28 @@
+<!-- index.html (hello-web) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hello Web</title>
+<style>
+body { font-family: system-ui, Arial, sans-serif; margin: 2rem; line-height: 1.4; }
+.card { max-width: 640px; border: 1px solid #ddd; border-radius: 12px; padding: 1.25rem; }
+button { padding: .6rem 1rem; border-radius: 8px; border: 1px solid #ccc; cursor: pointer; }
+</style>
+</head>
+<body>
+<div class="card">
+<h1>🎉 Hello, GitHub Pages!</h1>
+<p>If you can read this after publishing, your deployment worked. 👏</p>
+<button id="btn">Click me</button>
+<p id="out"></p>
+</div>
+<script>
+document.getElementById('btn').addEventListener('click', () => {
+const out = document.getElementById('out');
+out.textContent = `Clicked at ${new Date().toLocaleString()}`;
+});
+</script>
+</body>
+</html>
